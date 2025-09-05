@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digital DNA – The Cosy Canvas Co</title>
+  <meta name="description" content="Interactive Digital DNA audit for The Cosy Canvas Co: performance, SEO, security, accessibility, social footprint, market gap, threats, and actions." />
+  <style>
+    :root{
+      --magenta:#ff00e5; --green:#a8ff00; --blue:#00e5ff; --black:#0b0b10;
+      --card:rgba(255,255,255,.06); --border:rgba(255,255,255,.12); --muted:#b8c1cc; --text:#fff;
+      --warn:#ffc400; --danger:#ff4d4f;
+    }
+    html,body{height:100%}
+    body{margin:0; font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,"Helvetica Neue",Arial; color:var(--text); background:var(--black);
+      background-image:radial-gradient(1200px 600px at 10% -10%, rgba(255,0,229,.12), transparent 40%),radial-gradient(1000px 500px at 100% 10%, rgba(0,229,255,.10), transparent 45%),radial-gradient(900px 480px at 50% 120%, rgba(168,255,0,.07), transparent 50%);
+    }
+    .container{max-width:1120px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;z-index:30;background:linear-gradient(135deg,#0b0b10,#141a20);border-bottom:1px solid var(--border)}
+    .topbar{display:flex;gap:16px;align-items:center;justify-content:space-between}
+    nav a{color:var(--muted);text-decoration:none;font-size:14px;margin:0 10px}
+    nav a:hover,nav a.active{color:var(--blue)}
+    h1{font-size:32px;margin:8px 0 0;font-weight:900;letter-spacing:-.02em}
+    .lead{color:var(--muted);font-size:14px}
+
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:rgba(255,255,255,.08);color:var(--text);text-decoration:none;font-weight:700}
+    .btn:hover{background:rgba(255,255,255,.16)}
+    .btn:focus{outline:3px solid var(--blue);outline-offset:2px}
+
+    .grid{display:grid;gap:20px}
+    .g-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .g-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .g-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+    @media (max-width:960px){.g-2,.g-3,.g-4{grid-template-columns:1fr}}
+
+    .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;box-shadow:0 10px 25px rgba(0,0,0,.35)}
+    .section{padding:28px 0;border-bottom:1px solid var(--border)}
+    .section h2{margin:0 0 8px;font-size:22px;color:var(--green)}
+    .muted{margin:0 0 12px;color:var(--muted);font-size:14px}
+
+    .pill{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;border:1px solid}
+    .pill.info{background:rgba(0,229,255,0.12);color:var(--blue);border-color:rgba(0,229,255,.35)}
+    .pill.warn{background:rgba(255,196,0,0.12);color:var(--warn);border-color:rgba(255,196,0,.35)}
+    .pill.danger{background:rgba(255,77,79,0.12);color:var(--danger);border-color:rgba(255,77,79,.35)}
+
+    .gauge{position:relative;width:140px;height:140px}
+    .gauge svg{display:block}
+    .gauge .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+    .gauge .value{font-size:28px;font-weight:900}
+    .gauge .label{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+
+    .kpi{display:flex;gap:12px;align-items:center}
+    .kpi .count{font-size:22px;font-weight:900}
+    .kpi small{color:var(--muted)}
+
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container topbar" style="padding-top:16px;padding-bottom:12px">
+      <div>
+        <p class="lead" style="text-transform:uppercase;letter-spacing:.3em">Digital DNA Test</p>
+        <h1>The Cosy Canvas Co</h1>
+        <p class="lead">Hassle‑free bell tent rentals across Scotland — we deliver, set up & collect.</p>
+      </div>
+      <div class="kpi" aria-live="polite">
+        <div class="gauge" data-value="68" data-label="Overall"></div>
+        <div>
+          <span class="pill info">Fair</span>
+          <p class="muted">Several areas need attention for growth.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px">
+            <a class="btn" href="https://www.commitme.co/book" target="_blank" rel="noreferrer noopener">Book a Decode Call</a>
+            <button class="btn" onclick="window.print()">Export PDF</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="container" style="padding-top:0;padding-bottom:16px;overflow:auto;white-space:nowrap">
+      <a href="#scores">Scores</a>
+      <a href="#issues">Issues</a>
+      <a href="#seo">SEO</a>
+      <a href="#tech">Tech</a>
+      <a href="#social">Social</a>
+      <a href="#market">Market Gap</a>
+      <a href="#threats">Threats</a>
+      <a href="#actions">Actions</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Business Intelligence / Vibe -->
+    <section class="section" id="overview">
+      <h2>Business Intelligence & Vibe</h2>
+      <p class="muted">Positioning from site & socials: "Arrive, relax, make memories"; "Bell tent adventures made simple" (family‑friendly, outdoors‑forward, convenience‑led).</p>
+      <div class="grid g-3">
+        <div class="card">
+          <strong>Core offer</strong>
+          <p class="muted">4m & 6m bell tents; delivery, setup, collection; add‑ons (beds, awnings, camp kitchen).</p>
+        </div>
+        <div class="card">
+          <strong>Voice & visuals</strong>
+          <p class="muted">Warm, practical, scenic Scotland imagery; emphasis on ease and family/friends time.</p>
+        </div>
+        <div class="card">
+          <strong>Discovery drivers</strong>
+          <p class="muted">Rental pages, booking flow, locations hub, and shop categories create indexed entry points.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Score Dashboard -->
+    <section class="section" id="scores" aria-labelledby="scores-title">
+      <h2 id="scores-title">Score Dashboard</h2>
+      <p class="muted">Click each pillar’s card to review insights and actions.</p>
+      <div class="grid g-4">
+        <div class="card"><div class="kpi"><div class="gauge" data-value="38" data-label="Performance"></div><div><small class="muted">Page speed & loading</small></div></div></div>
+        <div class="card"><div class="kpi"><div class="gauge" data-value="92" data-label="SEO"></div><div><small class="muted">Search optimization</small></div></div></div>
+        <div class="card"><div class="kpi"><div class="gauge" data-value="85" data-label="Security"></div><div><small class="muted">Security & privacy</small></div></div></div>
+        <div class="card"><div class="kpi"><div class="gauge" data-value="92" data-label="Accessibility"></div><div><small class="muted">User accessibility</small></div></div></div>
+      </div>
+    </section>
+
+    <!-- Issues Summary -->
+    <section class="section" id="issues">
+      <h2>Issues Summary & Priority Guide</h2>
+      <p class="muted">Start with critical items, then resolve warnings within 2–4 weeks.</p>
+      <div class="grid g-3">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center"><strong>Critical Issues</strong><span class="pill danger">1</span></div>
+          <div class="card" style="background:rgba(255,77,79,.08);border-color:rgba(255,77,79,.2);margin-top:12px">
+            <strong>Site is not mobile‑responsive</strong>
+            <p class="muted">Impact: severe UX & SEO penalty. Fix: responsive grid/stack, fluid images, larger tap targets.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center"><strong>Warnings</strong><span class="pill warn">2</span></div>
+          <div class="grid" style="gap:12px;margin-top:12px">
+            <div class="card" style="background:rgba(255,196,0,.08);border-color:rgba(255,196,0,.25)">
+              <strong>Performance score is low (38/100)</strong>
+              <p class="muted">Enable Brotli, convert hero/gallery to WebP/AVIF, inline critical CSS, defer non‑critical JS.</p>
+            </div>
+            <div class="card" style="background:rgba(255,196,0,.08);border-color:rgba(255,196,0,.25)">
+              <strong>Meta description too long</strong>
+              <p class="muted">Trim to 150–160 chars; lead with value + primary keyword; match on‑page content.</p>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center"><strong>Optimization Ideas</strong><span class="pill info">0</span></div>
+          <p class="muted" style="margin-top:12px">Focus on critical & warning items first for fastest lift.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEO Analysis -->
+    <section class="section" id="seo">
+      <h2>SEO Analysis</h2>
+      <p class="muted">Status checks and best‑practice tips for quick wins.</p>
+      <div class="grid g-2">
+        <details class="card" open><summary><strong>Page Title</strong> — Optimized</summary><div class="muted">Keep 50–60 chars; front‑load primary keyword; avoid stuffing.</div></details>
+        <details class="card" open><summary><strong>Images</strong> — Alt text present</summary><div class="muted">Descriptive alt; keyword‑aware file names; WebP/AVIF + compression.</div></details>
+        <details class="card"><summary><strong>Headings</strong> — Proper H1 structure</summary><div class="muted">Exactly one H1; logical H1→H2→H3 hierarchy; descriptive & relevant.</div></details>
+        <details class="card"><summary><strong>Internal Links</strong> — Good structure</summary><div class="muted">Descriptive anchors; relevant links; quality over quantity.</div></details>
+        <details class="card"><summary><strong>Meta Description</strong> — Too long</summary><div class="muted">Trim to 150–160 characters; write to earn the click.</div></details>
+      </div>
+    </section>
+
+    <!-- Technical Performance -->
+    <section class="section" id="tech">
+      <h2>Technical Performance Metrics</h2>
+      <p class="muted">Foundational indicators of speed & infrastructure health.</p>
+      <div class="grid g-3">
+        <div class="card"><strong>Page Load Time</strong><p class="muted">3s — Good, could be faster</p></div>
+        <div class="card"><strong>Page Size</strong><p class="muted">0.12 MB — Optimal</p></div>
+        <div class="card"><strong>Pages Discovered</strong><p class="muted">1 — Pages found during crawl</p></div>
+        <div class="card"><strong>Mobile Responsive</strong><p class="muted">No — Critical for SEO</p></div>
+        <div class="card"><strong>SSL Security</strong><p class="muted">Secure — HTTPS valid</p></div>
+        <div class="card"><strong>XML Sitemap</strong><p class="muted">Found — Helps indexing</p></div>
+      </div>
+    </section>
+
+    <!-- Social DNA -->
+    <section class="section" id="social">
+      <h2>Social DNA</h2>
+      <p class="muted">Instagram present; early‑stage footprint. Build consistency around reels and booking CTAs.</p>
+      <div class="grid g-3">
+        <div class="card">
+          <h3 style="margin-top:0">Instagram</h3>
+          <div class="kpi" style="margin:8px 0">
+            <span class="count" id="igCount" contenteditable="true" role="textbox" aria-label="Instagram follower count">Enter followers</span>
+            <small>followers</small>
+          </div>
+          <p class="muted">Bio: "Bell tent adventures made simple. We set up at your chosen Scottish campsite. Arrive, relax, make memories."</p>
+          <p><a class="btn" href="https://www.instagram.com/thecosycanvasco/" target="_blank" rel="noreferrer noopener">Open @thecosycanvasco</a></p>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Highlights</h3>
+          <ul>
+            <li>Promo: 20% off first 10 bookings (IG/Reel)</li>
+            <li>Partner shout‑outs (e.g., Dark Horse 7s)</li>
+            <li>Reels: tournament day recap; sunrise/wild camping posts</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Opportunities</h3>
+          <ul>
+            <li>Pin “Book Now” in bio; link to booking page with UTM</li>
+            <li>Cross‑post Reels to TikTok; add on‑brand captions</li>
+            <li>Stories Highlights: Packages • What’s Included • Locations • FAQs • Reviews</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Market Gap & Threats -->
+    <section class="section" id="market">
+      <h2>Market Gap & Revenue Potential</h2>
+      <div class="grid g-3">
+        <div class="card"><strong>Discovery momentum</strong><p class="muted">Rental pages, locations & shop provide multiple organic entry points; social reels amplify.</p></div>
+        <div class="card"><strong>90‑day growth target</strong><p class="muted">Grow Instagram to 3k with weekly reels & partnerships; align captions with booking copy.</p></div>
+        <div class="card"><strong>Revenue upside</strong><p class="muted">Projected +£45K/yr with improved speed, mobile UX, local SEO & consistent social CTAs.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="threats">
+      <h2>Threat Assessment (Updated)</h2>
+      <div class="grid g-3">
+        <div class="card"><span class="pill warn">Social</span> Instagram present but early‑stage; risk of low awareness vs established competitors.</div>
+        <div class="card"><span class="pill danger">Performance</span> Slow loads reduce conversion; heavy images & render path.</div>
+        <div class="card"><span class="pill warn">SEO</span> Meta description length; ensure local schema (Scotland service areas) & GBP.</div>
+      </div>
+    </section>
+
+    <!-- Actions -->
+    <section class="section" id="actions">
+      <h2>Recommended Next Actions</h2>
+      <div class="grid g-2">
+        <div class="card"><strong>Mobilize for Mobile</strong><ul><li>Responsive grid/stack; fluid media; clamp() type</li><li>Tap targets ≥44px; add skip links & focus states</li><li>Re‑test with Lighthouse & Web Vitals</li></ul></div>
+        <div class="card"><strong>Speed Ops</strong><ul><li>Convert hero/gallery to WebP/AVIF; lazy‑load below fold</li><li>Inline critical CSS; defer non‑critical JS; enable Brotli</li><li>Serve from CDN; preconnect fonts</li></ul></div>
+        <div class="card"><strong>SERP Polish</strong><ul><li>Rewrite meta description (150–160 chars; hook + keyword)</li><li>Add LocalBusiness schema; unique location blurbs</li><li>Publish 1x/mo blog answering trip planning Qs</li></ul></div>
+        <div class="card"><strong>Social Engine</strong><ul><li>Post 3 Reels/week: setup timelapse, family kit, festival camp</li><li>UTM every CTA; monthly partner carousel</li><li>Set Highlights; pin booking CTA</li></ul></div>
+      </div>
+      <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn" href="https://www.commitme.co/book" target="_blank" rel="noreferrer noopener">Book a Decode Call</a>
+        <button class="btn" onclick="window.print()">Export PDF</button>
+      </div>
+      <p class="muted" style="margin-top:8px">Tip: Click the Instagram follower count to edit before hand‑off.</p>
+    </section>
+
+    <div class="section" style="text-align:center;font-size:12px;color:#999">© 2025 Commit Me Co — Digital DNA Test™ • <a href="https://www.commitme.co" target="_blank" rel="noreferrer noopener" style="color:var(--blue)">commitme.co</a></div>
+  </main>
+
+  <script>
+    // Gauges
+    function ringColor(v){ if(v>=90) return getComputedStyle(document.documentElement).getPropertyValue('--green').trim(); if(v>=70) return getComputedStyle(document.documentElement).getPropertyValue('--blue').trim(); if(v>=40) return '#ffc400'; return '#ff4d4f'; }
+    function makeGauge(el){ const size=140,stroke=12; const v=Number(el.getAttribute('data-value'))||0; const l=el.getAttribute('data-label')||''; const r=(size-stroke)/2; const c=2*Math.PI*r; const dash=(v/100)*c; const rem=Math.max(c-dash,.0001); const color=ringColor(v); el.innerHTML=`<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}" role="img" aria-label="${l} score ${v} out of 100"><circle cx="${size/2}" cy="${size/2}" r="${r}" stroke="#1f2937" stroke-width="${stroke}" fill="none"/><circle cx="${size/2}" cy="${size/2}" r="${r}" stroke="${color}" stroke-width="${stroke}" stroke-linecap="round" fill="none" stroke-dasharray="${dash} ${rem}" transform="rotate(-90 ${size/2} ${size/2})"/></svg><div class="center"><div class="value">${v}</div><div class="label">${l}</div></div>`; }
+    document.querySelectorAll('.gauge').forEach(makeGauge);
+  </script>
+</body>
+</html>
